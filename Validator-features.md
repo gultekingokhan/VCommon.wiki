@@ -4,7 +4,7 @@ func trimWhiteSpaces()
 ```
 Checks regex pattern in string and returns Bool:
 ```swift
-checkRegex(pattern: String) -> Bool
+func checkRegex(pattern: String) -> Bool
 ```
 Checks the `email` is valid or not:
 ```swift
