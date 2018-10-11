@@ -1,4 +1,4 @@
-Many thanks to [shickling](https://github.com/schickling) for this beatiful library: https://github.com/schickling/Device.swift
+Many thanks to [shickling](https://github.com/schickling) for creating this beautiful library: https://github.com/schickling/Device.swift
 
 Example usage:
 ```swift
