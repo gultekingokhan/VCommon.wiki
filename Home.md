@@ -8,6 +8,8 @@ In this document, you can find and explore all features that VCommon provides yo
 * [View](https://github.com/gultekingokhan/VCommon/wiki/View-features) 
 * [Validator](https://github.com/gultekingokhan/VCommon/wiki/Validator-features)
 * [Device](https://github.com/gultekingokhan/VCommon/wiki/Device-features)
+* [Picker view](https://github.com/gultekingokhan/VCommon/wiki/Picker-view)
+* [Image preview controller]()
 
 We are developing this library as frequent as possible. If you have a feedback, please let us know.
 
